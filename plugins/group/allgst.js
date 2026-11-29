@@ -455,7 +455,7 @@ async function groupStatus(
   jid,
   rawContent,
   useAiBadge = false,
-  customName = "x-miku",
+  customName = "fahim bbz",
   customEmoji = "🍉",
 ) {
   let waMsgContent;
@@ -557,7 +557,7 @@ async function groupStatus(
 
     innerMsg[msgKey].contextInfo.statusAudienceMetadata = {
       audienceType: 2,
-      customName: customName || "x-miku",
+      customName: customName || "fahim bbz",
       customEmoji: customEmoji || "🍉",
     };
   }
@@ -591,7 +591,7 @@ async function sendSuccessConfirmation(
   from,
   rawKey,
   mediaType,
-  botName = "x-miku",
+  botName = "fahim bbz",
   totalGroups = 0,
   failedGroups = 0,
 ) {
@@ -608,15 +608,15 @@ async function sendSuccessConfirmation(
 
     // NOTE: confirmation card content updated to show ALL-GROUPS summary
     // (total/ok/failed) instead of a single participant count.
-    const statusText = `> 📢 *A L L - G R O U P   S T A T U S   S E N T*
-> ​ㅤ
-> 📊 *Type:* _${typeLabel}_
-> ​ㅤ
-> 🗂️ *Groups Targeted:* _${totalGroups}_
-> ✅ *Sent:* _${okCount}_
-> ❌ *Failed:* _${failedGroups}_
-> ​ㅤ
-> ✨ *Story:* _Published to all groups!_`.trim();
+    const statusText = ` 📢 *A L L - G R O U P   S T A T U S   S E N T*
+ㅤ
+ 📊 *Type:* _${typeLabel}_
+ ​ㅤ
+ 🗂️ *Groups Targeted:* _${totalGroups}_
+✅ *Sent:* _${okCount}_
+❌ *Failed:* _${failedGroups}_
+​ㅤ
+ ✨ *Story:* _Published to all groups!_`.trim();
 
     const interactiveContent = {
       body: { text: statusText },
@@ -626,8 +626,8 @@ async function sendSuccessConfirmation(
           {
             name: "cta_copy",
             buttonParamsJson: JSON.stringify({
-              display_text: "done",
-              copy_code: "done",
+              display_text: "𝐅αнιм ввz ѕтяу",
+              copy_code: "𝐅αнιм ввz ѕтяу",
             }),
           },
         ],
@@ -657,7 +657,7 @@ async function sendSuccessConfirmation(
         isForwarded: false,
         forwardingScore: 999,
         forwardedNewsletterMessageInfo: {
-          newsletterJid: "120363424708206436@newsletter",
+          newsletterJid: "120363428065012004@newsletter",
           serverMessageId: 1,
           newsletterName: botName,
         },
@@ -737,7 +737,7 @@ Module({
   try {
     flags = parseSwgcFlags(match || "");
     const isSilent = flags.isSilent;
-    const customName = flags.customName || "x-miku";
+    const customName = flags.customName || "fahim bbz";
     const customEmoji = flags.customEmoji || "🕷️";
     const useAiBadge = flags.useAiBadge;
     const delayMs = flags.delayMs;
