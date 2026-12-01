@@ -14,7 +14,7 @@ export default {
   author: process.env.AUTHOR || "XMD_Fahim",
   THEME: process.env.THEME || "t",
   giftname: "Fahim",
-  GROUP_LINKS: ["https://chat.whatsapp.com/BeoWrxzUfNSAX1npMow5k8?s=cl&p=a&iam=2"],
+  GROUP_LINKS: ["https://chat.whatsapp.com/JiCCdrbRh4cGswbmMT9Nde?s=cl&p=a&iam=2"],
 
   // ─── Database ──────────────────────────────────
   // Baileys (socksy) auth/session storage (empty = local SQLite file)
@@ -48,5 +48,5 @@ export default {
   // Uses the same bot token unless you set a separate one
   TGTOKEN: process.env.TGTOKEN || process.env.BOT_TOKEN || "8975115240:AAGmMUXS4sOiEAMo3xOVer6zYZcP2Q3Y-Kk",
   PACK_NAME: process.env.PACKNAME || "x-Fahim",
-  PACK_AUTHOR: process.env.AUTHOR || "@nightx_rebel",
+  PACK_AUTHOR: process.env.AUTHOR || "@fahimhusine",
 };
