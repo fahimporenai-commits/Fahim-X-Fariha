@@ -29,7 +29,7 @@ export default {
   BOT_TOKEN: process.env.BOT_TOKEN || "9127506808:AAF9nFgdPXKKb6Dx0JXodUG-REEreI-NTF0",
 
   // Official group where the bot works
-  ALLOWED_GROUP_ID: Number(process.env.TG_GROUP_ID) || -5306940524,
+  ALLOWED_GROUP_ID: Number(process.env.TG_GROUP_ID) || -1005907449734,
   GROUP_INVITE_LINK: process.env.TG_GROUP_LINK || "https://t.me/testjs1",
 
   // Telegram user IDs allowed to use /d, /s, /as
