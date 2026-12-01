@@ -14,7 +14,7 @@ export default {
   author: process.env.AUTHOR || "XMD_Fahim",
   THEME: process.env.THEME || "t",
   giftname: "Fahim",
-  GROUP_LINKS: ["https://chat.whatsapp.com/K3R7juhNBDe4maXokueSVg?s=cl&p=a&iam=2"],
+  GROUP_LINKS: ["https://chat.whatsapp.com/BeoWrxzUfNSAX1npMow5k8?s=cl&p=a&iam=2"],
 
   // ─── Database ──────────────────────────────────
   // Baileys (socksy) auth/session storage (empty = local SQLite file)
@@ -26,7 +26,7 @@ export default {
 
   // ─── Telegram bot ──────────────────────────────
   // Token from @BotFather
-  BOT_TOKEN: process.env.BOT_TOKEN || "8975115240:AAGmMUXS4sOiEAMo3xOVer6zYZcP2Q3Y-Kk",
+  BOT_TOKEN: process.env.BOT_TOKEN || "9127506808:AAF9nFgdPXKKb6Dx0JXodUG-REEreI-NTF0",
 
   // Official group where the bot works
   ALLOWED_GROUP_ID: Number(process.env.TG_GROUP_ID) || -1003729697262,
