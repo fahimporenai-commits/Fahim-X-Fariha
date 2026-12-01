@@ -30,7 +30,7 @@ export default {
 
   // Official group where the bot works
   ALLOWED_GROUP_ID: Number(process.env.TG_GROUP_ID) || -5306940524,
-  GROUP_INVITE_LINK: process.env.TG_GROUP_LINK || "https://t.me/fahim_md_bot1",
+  GROUP_INVITE_LINK: process.env.TG_GROUP_LINK || "https://t.me/testjs1",
 
   // Telegram user IDs allowed to use /d, /s, /as
   // Example: "123456789,987654321"  (empty = any group admin)
